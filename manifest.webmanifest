@@ -1,0 +1,1 @@
+{"name": "平靜風浪 多人版", "short_name": "平靜風浪 多人版", "start_url": "./", "scope": "./", "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "background_color": "#0c2233", "theme_color": "#0b1a33", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
